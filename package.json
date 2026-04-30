@@ -1,0 +1,7 @@
+{
+  "name": "vercel-xhttp-relay",
+  "version": "1.1.0",
+  "description": " (Node.js runtime, 128MB memory)",
+  "private": true,
+  "license": "MIT"
+}
